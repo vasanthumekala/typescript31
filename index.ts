@@ -8,3 +8,4 @@ function numberPattern(num: number): string {
 
 const num = 5;
 console.log(numberPattern(num)); // Output: "12345"
+
